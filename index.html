@@ -14,18 +14,9 @@
     <title>Nesma Elsousi | Software Engineer</title>
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
 
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="fonts/fonts.css" />
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-    />
     <!-- CSS -->
     <link rel="stylesheet" href="Css/style.css" />
   </head>
@@ -66,7 +57,7 @@
           </button>
 
           <a href="#contact" class="btn small" data-i18n="nav.contact">
-            Let's Talk  
+            Let's Talk
           </a>
         </div>
       </nav>
@@ -98,7 +89,7 @@
 
           <div class="actions">
             <a class="btn" href="#projects" data-i18n="hero.projectsButton">
-              Explore My Work  
+              Explore My Work
             </a>
 
             <a
@@ -106,7 +97,7 @@
               href="#contact"
               data-i18n="hero.contactButton"
             >
-              Get in Touch  
+              Get in Touch
             </a>
           </div>
 
@@ -116,7 +107,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              GitHub  
+              GitHub
             </a>
 
             <a
@@ -124,16 +115,18 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn  
+              LinkedIn
             </a>
 
-            <a href="mailto:n.elsosey@gmail.com"> Email   </a>
+            <a href="mailto:n.elsosey@gmail.com"> Email </a>
           </div>
         </div>
 
         <div class="hero-visual" aria-hidden="true">
           <div class="orbit">
-            <div class="monogram">NE</div>
+            <div class="profile-image">
+              <img src="image/logo.png" alt="Nesma El-Sousi" />
+            </div>
           </div>
 
           <div class="float one">&lt;/&gt; Laravel & PHP</div>
@@ -148,7 +141,7 @@
 
       <section class="section about-section" id="about">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head reveal" data-word="About">
             <div class="eyebrow" data-i18n="about.label">01 / About Me</div>
 
             <h2 data-i18n="about.title">
@@ -182,7 +175,7 @@
                   class="btn"
                   data-i18n="about.projectsButton"
                 >
-                  Explore My Projects  
+                  Explore My Projects
                 </a>
 
                 <a
@@ -190,7 +183,7 @@
                   class="about-text-link"
                   data-i18n="about.contactButton"
                 >
-                  Let's work together  
+                  Let's work together
                 </a>
               </div>
             </div>
@@ -284,7 +277,7 @@
 
       <section class="section" id="projects">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head reveal" data-word="Projects">
             <div class="eyebrow" data-i18n="projects.label">
               02 / Selected Work
             </div>
@@ -339,7 +332,7 @@
                     data-project="superfit"
                     data-i18n="projects.viewDetails"
                   >
-                    View Details  
+                    View Details
                   </button>
 
                   <a
@@ -348,7 +341,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub  
+                    GitHub
                   </a>
                 </div>
               </div>
@@ -394,7 +387,7 @@
                     data-project="bazaar"
                     data-i18n="projects.viewDetails"
                   >
-                    View Details  
+                    View Details
                   </button>
 
                   <a
@@ -403,7 +396,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub  
+                    GitHub
                   </a>
                 </div>
               </div>
@@ -454,7 +447,7 @@
                     data-project="freelancego"
                     data-i18n="projects.viewDetails"
                   >
-                    View Details  
+                    View Details
                   </button>
 
                   <a
@@ -463,7 +456,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub  
+                    GitHub
                   </a>
                 </div>
               </div>
@@ -513,7 +506,7 @@
                     data-project="ecommerce"
                     data-i18n="projects.viewDetails"
                   >
-                    View Details  
+                    View Details
                   </button>
 
                   <a
@@ -522,7 +515,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Live Demo  
+                    Live Demo
                   </a>
                 </div>
               </div>
@@ -572,7 +565,7 @@
                     data-project="medical"
                     data-i18n="projects.viewDetails"
                   >
-                    View Details  
+                    View Details
                   </button>
                 </div>
               </div>
@@ -619,7 +612,7 @@
                     data-project="portfolio"
                     data-i18n="projects.viewDetails"
                   >
-                    View Details  
+                    View Details
                   </button>
 
                   <a
@@ -628,7 +621,7 @@
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub  
+                    GitHub
                   </a>
                 </div>
               </div>
@@ -641,9 +634,17 @@
      SKILLS
 ========================================= -->
 
+      <div class="band" aria-hidden="true" dir="ltr">
+        <p>
+          <span>Laravel</span><span>React</span><span>PHP</span
+          ><span>PostgreSQL</span><span>REST APIs</span><span>Docker</span
+          ><span>Tailwind CSS</span>
+        </p>
+      </div>
+
       <section class="section" id="skills">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head reveal" data-word="Skills">
             <div class="eyebrow" data-i18n="skills.label">03 / Tech Stack</div>
 
             <h2 data-i18n="skills.title">Tools of the trade.</h2>
@@ -707,7 +708,7 @@
 
       <section class="section" id="education">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head reveal" data-word="Journey">
             <div class="eyebrow" data-i18n="education.label">
               04 / Background
             </div>
@@ -767,123 +768,144 @@
      CONTACT
 ========================================= -->
 
-      <section class="section" id="contact">
-        <div class="container">
-          <div class="section-head reveal">
+      
+<section class="section contact-section" id="contact">
+    <div class="container">
+
+        <div class="section-head reveal" data-word="Contact">
             <div class="eyebrow" data-i18n="contact.label">05 / Contact</div>
-
             <h2 data-i18n="contact.title">Let's build something great.</h2>
+            <p data-i18n="contact.subtitle">
+                Have a project in mind? Let's talk about it.
+            </p>
+        </div>
 
-            <p data-i18n="contact.subtitle"></p>
-          </div>
+        <div class="contact-layout">
 
-          <div class="contact-layout">
             <div class="contact-details reveal">
-              <h3 data-i18n="contact.connect">Let's connect</h3>
 
-              <p>
-                Email
-                <br />
+                <div class="contact-intro">
+                    <span class="contact-tag">GET IN TOUCH</span>
+                    <h3 data-i18n="contact.connect">Let's connect</h3>
+                    <p>
+                        I'm always open to discussing new projects,
+                        creative ideas, and opportunities.
+                    </p>
+                </div>
 
-                <a href="mailto:n.elsosey@gmail.com"> n.elsosey@gmail.com   </a>
-              </p>
+                <div class="contact-methods">
 
-              <p>
-                LinkedIn
-                <br />
+                    <a class="contact-item"
+                       href="mailto:n.elsosey@gmail.com">
+                        <span class="contact-icon">✉</span>
+                        <span class="contact-info">
+                            <small>Email</small>
+                            <strong>n.elsosey@gmail.com</strong>
+                        </span>
+                        <span class="contact-arrow">↗</span>
+                    </a>
 
-                <a
-                  href="https://www.linkedin.com/in/nesma-al-sousi-5a2a97237/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-i18n="contact.linkedin"
-                >
-                  View my profile  
-                </a>
-              </p>
+                    <a class="contact-item"
+                       href="https://www.linkedin.com/in/nesma-al-sousi-5a2a97237/"
+                       target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">in</span>
+                        <span class="contact-info">
+                            <small>LinkedIn</small>
+                            <strong data-i18n="contact.linkedin">
+                                View my profile
+                            </strong>
+                        </span>
+                        <span class="contact-arrow">↗</span>
+                    </a>
 
-              <p>
-                GitHub
-                <br />
+                    <a class="contact-item"
+                       href="https://github.com/nesmaelsousy"
+                       target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">⌘</span>
+                        <span class="contact-info">
+                            <small>GitHub</small>
+                            <strong data-i18n="contact.github">
+                                Explore my repositories
+                            </strong>
+                        </span>
+                        <span class="contact-arrow">↗</span>
+                    </a>
 
-                <a
-                  href="https://github.com/nesmaelsousy"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-i18n="contact.github"
-                >
-                  Explore my repositories  
-                </a>
-              </p>
+                    <a class="contact-item"
+                       href="https://wa.me/972592015235"
+                       target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">☏</span>
+                        <span class="contact-info">
+                            <small>WhatsApp</small>
+                            <strong data-i18n="contact.whatsapp">
+                                Start a conversation
+                            </strong>
+                        </span>
+                        <span class="contact-arrow">↗</span>
+                    </a>
 
-              <p>
-                WhatsApp
-                <br />
-
-                <a
-                  href="https://wa.me/972592015235"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-i18n="contact.whatsapp"
-                >
-                  Start a conversation  
-                </a>
-              </p>
+                </div>
             </div>
 
-            <form
-              class="panel form reveal"
-              action="https://formspree.io/f/xeedlajl"
-              method="POST"
-            >
-              <div class="field">
-                <label for="name" data-i18n="contact.form.name">
-                  Your name
-                </label>
+            <form class="panel form contact-form reveal"
+                  action="https://formspree.io/f/xeedlajl"
+                  method="POST">
 
-                <input
-                  id="name"
-                  name="name"
-                  type="text"
-                  required
-                  data-i18n-placeholder="contact.form.namePlaceholder"
-                />
-              </div>
+                <div class="form-heading">
+                    <span class="contact-tag">SEND A MESSAGE</span>
+                    <h3>Tell me about your project</h3>
+                    <p>I'd love to hear what you're working on.</p>
+                </div>
 
-              <div class="field">
-                <label for="email" data-i18n="contact.form.email">
-                  Email address
-                </label>
+                <div class="field">
+                    <label for="name" data-i18n="contact.form.name">
+                        Your name
+                    </label>
+                    <input
+                        id="name"
+                        name="name"
+                        type="text"
+                        placeholder="Enter your name"
+                        required
+                    />
+                </div>
 
-                <input
-                  id="email"
-                  name="email"
-                  type="email"
-                  required
-                  data-i18n-placeholder="contact.form.emailPlaceholder"
-                />
-              </div>
+                <div class="field">
+                    <label for="email" data-i18n="contact.form.email">
+                        Email address
+                    </label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        placeholder="Enter your email"
+                        required
+                    />
+                </div>
 
-              <div class="field">
-                <label for="message" data-i18n="contact.form.message">
-                  Tell me about your project
-                </label>
+                <div class="field">
+                    <label for="message" data-i18n="contact.form.message">
+                        Message
+                    </label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tell me about your project..."
+                        required
+                    ></textarea>
+                </div>
 
-                <textarea
-                  id="message"
-                  name="message"
-                  required
-                  data-i18n-placeholder="contact.form.messagePlaceholder"
-                ></textarea>
-              </div>
+                <button class="btn contact-submit"
+                        type="submit"
+                        data-i18n="contact.form.button">
+                    Send Message <span>↗</span>
+                </button>
 
-              <button class="btn" type="submit" data-i18n="contact.form.button">
-                Send Message  
-              </button>
             </form>
-          </div>
         </div>
-      </section>
+    </div>
+</section>
+
     </main>
 
     <!-- =========================================
@@ -1030,7 +1052,7 @@
             rel="noopener noreferrer"
             data-i18n="modal.github"
           >
-            GitHub Repository  
+            GitHub Repository
           </a>
 
           <a
@@ -1041,7 +1063,7 @@
             rel="noopener noreferrer"
             data-i18n="modal.demo"
           >
-            Live Demo  
+            Live Demo
           </a>
 
           <a
@@ -1050,7 +1072,7 @@
             id="modalTalkButton"
             data-i18n="modal.ctaButton"
           >
-            Let's Talk  
+            Let's Talk
           </a>
         </div>
       </div>
