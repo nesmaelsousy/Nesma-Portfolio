@@ -1360,3 +1360,93 @@ h4 {
         animation: none;
     }
 }
+/* =========================
+   PROJECTS: STACKED CARDS
+   ألصقي هذا بآخر style.css
+========================= */
+
+#projects .grid.projects {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+#projects .project {
+    --panel: #641E35;
+    --text: #FFF8F3;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: clamp(20px, 3vw, 48px);
+    padding: clamp(16px, 2vw, 28px);
+    background: var(--panel);
+    color: var(--text);
+    border-radius: 34px;
+    box-shadow: 0 -12px 40px #25232926;
+}
+
+#projects .project:nth-child(3n+2) { --panel: #FFF8F3; --text: #252329; }
+#projects .project:nth-child(3n) { --panel: #252329; }
+
+#projects .project:nth-child(even) .project-cover { order: 2; }
+
+#projects .project-cover {
+    aspect-ratio: auto;
+    min-height: 420px;
+    border-radius: 22px;
+}
+
+#projects .glyph { position: absolute; inset: 0; }
+
+#projects .number {
+    background: #FFF8F3;
+    color: #641E35;
+    font-weight: 800;
+}
+
+#projects .project-body { justify-content: center; gap: 18px; padding: 8px; }
+
+#projects .project-body h3 {
+    font: 800 clamp(26px, 3.4vw, 48px)/1.25 var(--display);
+}
+
+#projects .project-body p,
+#projects .project-type,
+#projects .project-link.secondary { color: inherit; }
+
+#projects .tag { border-color: currentColor; }
+
+#projects .case-study-btn {
+    background: var(--text);
+    color: var(--panel);
+    padding: 12px 28px;
+    transition: translate .25s;
+}
+
+#projects .case-study-btn:hover { translate: 0 -3px; }
+
+/* التكديس: للشاشات العريضة والطويلة كفاية */
+@media (min-width: 900px) and (min-height: 650px) {
+    #projects .project {
+        position: sticky;
+        top: 90px;
+        min-height: min(560px, 100svh - 180px);
+    }
+
+    #projects .project-cover { min-height: 0; }
+
+    #projects .project:nth-child(2) { top: 104px; }
+    #projects .project:nth-child(3) { top: 118px; }
+    #projects .project:nth-child(4) { top: 132px; }
+    #projects .project:nth-child(5) { top: 146px; }
+    #projects .project:nth-child(6) { top: 160px; }
+}
+
+@media (max-width: 899px) {
+    #projects .project { grid-template-columns: minmax(0, 1fr); }
+    #projects .project:nth-child(even) .project-cover { order: 0; }
+    #projects .project-cover { min-height: 0; aspect-ratio: 4/3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #projects .project { position: static; }
+}
